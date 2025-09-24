@@ -1,0 +1,13 @@
+ipykernel
+pandas
+numpy
+matplotlib
+seaborn
+missingno
+pyarrow
+scikit-learn
+feature_engine
+catboost
+optuna
+xgboost
+lightgbm
